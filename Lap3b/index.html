@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+<h2>Contact Us</h2>
+    <div class="container">
+        <form class="contact-form">
+            <div class="form-field">
+                <label for="full-name">FULL NAME *</label>
+                <input type="text" placeholder="Enter Your Name" id="full-name">
+            </div>
+            <div class="form-row">
+                <div class="form-field half-width">
+                    <label for="mail">EMAIL *</label>
+                    <input type="email" placeholder="Enter Your Email" id="mail">
+                </div>
+                <div class="form-field half-width">
+                    <label for="phone">PHONE</label>
+                    <input type="tel" placeholder="Enter Number Phone" id="phone">
+                </div>
+            </div>
+            <div class="form-field">
+                <label for="services">NEEDED SERVICES *</label>
+                <select id="services" required>
+                    <option value="" disabled selected>Please chooses</option>
+                    <option value="website">Website</option>
+                    <option value="app">Apple</option>
+                    <option value="deep-work">Deep work</option>
+                </select>
+            </div>
+            <div class="form-field">
+                <label for="message">MESSAGE</label>
+                <textarea placeholder="Your Message here..." rows="6" id="message"></textarea>
+            </div>
+            <button class="button" onclick="" type="submit" >Submit →</button>
+        </form>
+    </div>
+</body>
+</html>
